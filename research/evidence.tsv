@@ -1,0 +1,12 @@
+id	site	cave	sample	granularity	period_reported	where	layer	method	status	sampling	source	locator	note
+KIZ-001	kizil	1	蓝色样	sample	5—6世纪（文章对洞窟的判断）	洞窟后部右上	蓝色颜料；表面为后期保护涂层	以 SEM-EDS 为鉴定依据	detected	脱落样；非系统抽样	https://doi.org/10.1155/2019/8502524	表1；§2.1、3.2、3.3、3.5	拉曼受荧光干扰、XRD 样量不足，均未得到可用于鉴定蓝色颜料的结果；不能外推矿源。
+KIZ-069-A	kizil	69	69B-1	sample		右壁佛像前；发髻为推测原位	蓝色颜料	SEM-EDS、拉曼、FTIR	detected	2013年收集已脱落且无法回贴碎片	https://doi.org/10.3785/j.issn.1008-9497.2022.06.011	表1；§3.1	记录收集位置，不将推测脱落位置写成确定原位。
+KIZ-069-B	kizil	69	69B-2	sample		左壁佛像前；发髻为推测原位	蓝色颜料	SEM-EDS、拉曼	detected	2013年收集已脱落且无法回贴碎片	https://doi.org/10.3785/j.issn.1008-9497.2022.06.011	表1；§3.1	与69B-1为同窟样品，不能按两个洞窟计数。
+GET-038	kizil	38		cave	4世纪（该表分期）			XRD	detected	表4洞窟汇总；采样分母未核实	https://getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad1.pdf#page=18	李最雄，表4，印刷页50	
+GET-114	kizil	114		cave	4世纪（该表分期）			XRD	detected	表4洞窟汇总；采样分母未核实	https://getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad1.pdf#page=18	李最雄，表4，印刷页50	
+GET-171	kizil	171		cave	5世纪（该表分期）			XRD	detected	表4洞窟汇总；采样分母未核实	https://getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad1.pdf#page=18	李最雄，表4，印刷页50	
+GET-179	kizil	179		cave	7世纪（该表分期）			XRD	detected	表4洞窟汇总；采样分母未核实	https://getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad1.pdf#page=18	李最雄，表4，印刷页50	
+GET-180	kizil	180		cave	8世纪（该表分期）			XRD	detected	表4洞窟汇总；采样分母未核实	https://getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad1.pdf#page=18	李最雄，表4，印刷页50	
+GET-186	kizil	186		cave	7世纪（该表分期）			XRD	detected	表4洞窟汇总；采样分母未核实	https://getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad1.pdf#page=18	李最雄，表4，印刷页50	
+GET-077	kizil	77		cave	6世纪（该表分期）			XRD（表级）	unknown	表4蓝色列为空；不知是否采到可比蓝色样品	https://getty.edu/conservation/publications_resources/pdf_publications/pdf/2nd_silkroad1.pdf#page=18	李最雄，表4，印刷页50	不能认作未检出。
+KUM-2012	kumtura			group				XRD、XRF、剖面显微、拉曼（研究级）	detected	可核摘要仅给研究集合，不将阳性分配到单窟	https://ygx.sxu.edu.cn/portals/search/allSearchList?matchNo=1&matchType=1&searchFld=keywordst&searchWord=%E5%BA%93%E6%9C%A8%E5%90%90%E5%96%87%E7%9F%B3%E7%AA%9F	李英亮等，2012，摘要，78–81页	摘要列34、45、46、50、56、58、60、63窟为研究范围，但未逐窟分配青金石阳性；待核全文样本表。

@@ -1,0 +1,41 @@
+{
+  "season_multipliers": [1.0, 1.22, 1.0, 1.45],
+  "season_steps": 4,
+  "rules": {
+    "cargo_cost_per_price_unit": 600,
+    "access_cost_per_price_unit": 240,
+    "cargo_cost_per_step": 180,
+    "delay_chance_by_season": [0.09, 0.09, 0.09, 0.23],
+    "delay_extra_steps": [1, 3],
+    "order_units": [1, 2]
+  },
+  "nodes": {
+    "sar": ["regional", "Sar-e-Sang 矿点"],
+    "kashgar": ["regional", "喀什"],
+    "aksu": ["regional", "阿克苏"],
+    "kuqa": ["local", "库车"],
+    "kizil": ["local", "克孜尔石窟"],
+    "kumtura": ["local", "库木吐喇石窟"]
+  },
+  "edges": [
+    ["sar-kashgar", "sar", "kashgar", 1.8, true, "西向山地候选段"],
+    ["kashgar-aksu", "kashgar", "aksu", 1.25, false, "盆地西北缘候选段"],
+    ["aksu-kuqa", "aksu", "kuqa", 1.12, false, "盆地北缘候选段"],
+    ["kuqa-kizil", "kuqa", "kizil", 1.35, false, "龟兹近程接入候选段"],
+    ["kuqa-kumtura", "kuqa", "kumtura", 1.2, false, "龟兹近程接入候选段"]
+  ],
+  "sources": [
+    {"id":"west","entry":"sar","origin":"Sar-e-Sang 候选（未归源）","chance":0.73,"quantity":[2,6],"price":2.8},
+    {"id":"unknown","entry":"kashgar","origin":"地质产地未知（仅代表另一供货渠道）","chance":0.68,"quantity":[2,6],"price":2.1}
+  ],
+  "scenarios": {
+    "central": {"label":"库车集中分销","markets":[["kuqa",1.0]]},
+    "distributed": {"label":"阿克苏与库车分销","markets":[["aksu",0.45],["kuqa",0.55]]}
+  },
+  "teams": [
+    {"id":"K1","site":"kizil","active":[12,62],"chance":0.68,"budget":[8,17],"patience":3},
+    {"id":"K2","site":"kizil","active":[20,70],"chance":0.60,"budget":[6,13],"patience":2},
+    {"id":"Q1","site":"kumtura","active":[12,62],"chance":0.68,"budget":[8,17],"patience":3},
+    {"id":"Q2","site":"kumtura","active":[20,70],"chance":0.60,"budget":[6,13],"patience":2}
+  ]
+}
